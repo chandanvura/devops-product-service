@@ -1,0 +1,23 @@
+replicaCount: 2
+
+image:
+  repository: chandanvura/devops-product-service
+  tag: "v1"
+  pullPolicy: Always
+
+service:
+  type: ClusterIP
+  port: 3001
+  targetPort: 3001
+
+resources:
+  requests:
+    memory: "64Mi"
+    cpu: "250m"
+  limits:
+    memory: "128Mi"
+    cpu: "500m"
+
+app:
+  name: product-service
+  port: 3001
