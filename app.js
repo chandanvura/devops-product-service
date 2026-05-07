@@ -8,7 +8,8 @@ const products = [
   { id: 2, name: 'Phone',     price: 699,  stock: 100 },
   { id: 3, name: 'Tablet',    price: 499,  stock: 75  },
   { id: 4, name: 'Headphones',price: 199,  stock: 200 },
-  { id: 5, name: 'Smartwatch',price: 299,  stock: 150 },
+  { id: 5, name: 'Smartwatch', price: 299, stock: 150 },
+  { id: 6, name: 'Monitor', price: 399, stock: 60 },
 ];
 
 // Get all products
